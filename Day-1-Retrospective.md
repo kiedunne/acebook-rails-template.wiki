@@ -33,4 +33,4 @@ Finally Jackie and Asad attempted to reiterate on that knowledge at the end by d
 Points to look into 
 - 'Devise' gem
 - 'paperclip' gem
-- 'oAuth' 
+- 'OAuth' 
