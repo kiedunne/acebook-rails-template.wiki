@@ -8,4 +8,3 @@
 - Review each pull request and make sure to comment on them - Try to use this as a knowledge sharing ground
 
 - Try and pair on tasks and do them feature by feature
-- 
