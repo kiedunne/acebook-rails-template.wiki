@@ -21,9 +21,10 @@ We realised that the application was untested, so we need to look into which tes
 - Rspec (For backend logic)
 - Capybara (Front end UI)
 
-1. We agreed that by Friday, we would ideally have Test Driven CRUD application
+We agreed that by Friday, we would ideally have:
+1. A Test Driven CRUD application
 2. If we are on track to get it finished, we would love to have Test Driven Authorisation system
-3. We would additionally want a consistent UI
+3. We would additionally want a consistent UI thematically
 
 We created a plan and several diagrams after that which detailed the lifecycle of a post/get request and response. The README will now be subsequently updated with the pictures of the diagrams we made on the white boards.
 
