@@ -11,15 +11,15 @@ After that we looked into authentication which consisted of:
 - login 
 - logout
 
-Then we checked whether we wanted to stick SQLite which came with the ``` rails new ``` command
+Then we checked whether we wanted to stick SQLite which came with the ``` rails new ``` command and we need to discuss whether we want to:
 - Either stick to SQLite
-- Or lean heavily towards Postgres
+- Or lean heavily towards Postgres (as it seems to be an industry standard)
 
-Then we looked at a mini application that was made by Asad thanks to the tutorial which everyone followed and loved.
+Then we looked at a mini application that was made by Asad, thanks to the tutorial we set for each team member to look at in during the stand up. It was well received however...
 
-We realised that the application was untested, so we need to look into testing frameworks
-- Rspec
-- Capybara
+We realised that the application was untested, so we need to look into which testing frameworks we would use such as:
+- Rspec (For backend logic)
+- Capybara (Front end UI)
 
 We agreed that by Friday, we would ideally have Test Driven CRUD application
 If we are on track to get it finished, we would love to have Test Driven Authorisation system
