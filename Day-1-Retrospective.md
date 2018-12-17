@@ -1,4 +1,4 @@
-We started off by looking at sketchboard.me thanks to Jackie! We thought it would be good to create a diagram to get a high level overview of the tasks that we need to complete.
+We started off by looking at sketchboard.me which we thought a useful tool to help us diagram thanks to Jackie! We thought it would be good to create a diagram to get a high level overview of the tasks that we need to complete.
 
 We started off with what the basics by mapping out a CRUD application which has the components of:
 - create
